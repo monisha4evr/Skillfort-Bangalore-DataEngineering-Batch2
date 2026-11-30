@@ -262,4 +262,115 @@ print(add(10,20))
 
 
 Recursion 
+---------
+
+-- function call itself  
+
+# 5 !   = 120  (5*4*3*2*1)
+
+
+def factorial(n):
+    if n==1:
+        return 1 
+    return n * factorial(n-1)
+
+print(factorial(5))
+
+#  5 * factorial(5-1)
+#  5 * 4 * factorial(4-1)
+#  5 * 4 * 3 * factorial(3-1)
+#  5 * 4 * 3 * 2 * factorial(2-1)
+#  5* 4*3*2*1 = 120
+
+# Nested function
+
+def outer():
+    x=10
+    def inner():
+        print(x)
+    return inner()
+outer()
+
+def outer():
+    x=10
+    print("outer")
+    def inner():
+        print(x)
+    return inner
+
+inn=outer()
+print(type(inn))
+inn()
+print(outer())
+
 higher order function 
+
+-  function receive or return another function 
+- map 
+- filter 
+- reduce 
+
+- map 
+-- it return new list  
+
+
+
+Syntax: map(function,iterable)
+
+a=[1,2,3,4,5]
+print(list(map(lambda i:i*2,a)))
+print(tuple(map(lambda i:i*2,a)))
+print(set(map(lambda i:i*2,a)))
+
+for i in map(lambda i:i*2,a):
+    print(i)
+
+
+filter 
+    -- it filter values based on condition
+
+
+syntax:filter(function,iterable)
+
+a=[1,2,3,4,5]
+
+print(list(filter(lambda i:i%2==0,a)))
+
+from functools import reduce
+m=[1,2,3,4,5]
+print(reduce(lambda a,c:a+c,m))
+
+a=["apple","orange","banana","kiwi"]
+print(list(map(str.upper,a)))
+print(list(map(len,a)))
+
+
+Gerator 
+=> return only one value at the time 
+=> pause and play 
+=> yield and next() used 
+
+yield -> return only one 
+
+
+def display():
+    yield 1
+    yield 2
+    yield 3
+    yield 4
+
+d=display()
+print(next(d))
+print(next(d))
+print(next(d))
+
+# iter function
+
+a=['apple','orange','banana']
+lst=iter(a)
+print(next(lst))
+print(next(lst))
+print(next(lst))
+print(next(lst))
+print(next(lst))
+
