@@ -374,3 +374,29 @@ print(next(lst))
 print(next(lst))
 print(next(lst))
 
+
+Decorator
+-------- 
+-- denoted by '@'
+fucntion that extend the functionality without modifying the original function 
+
+
+def decorator(func):
+    def wrapper():
+        print("WElcome to Decorator")
+        func()
+        print("after this function call")
+    return wrapper
+
+@decorator
+def greet():
+    print("Welcome to Python Programming")
+
+greet()
+
+@decorator
+def display():
+    print("Display function")
+
+display()
+

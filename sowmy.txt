@@ -1,0 +1,4 @@
+Wellcome to file handling
+ Python is Intersting Language
+ Easy to Learn
+ simple syntax
