@@ -66,7 +66,7 @@ to read
 
 
 seek() -> moves toward the specific position
-tell() -> tells the current cursor position
+tell() -> tells the current cursor position 
 
 with open("Ganeswari.txt","r") as file:
     print(file.read() )
