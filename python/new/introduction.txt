@@ -1,0 +1,65 @@
+=> high level , interpreter , programming Language 
+=> General purpose Language 
+=> Cross platform Support 
+=> case sensitive 
+=> extension .py 
+=> dynamic Typed
+
+
+Types of Language 
+1. programming Language => normal user can understand 
+2. Machine Language  => Assembly
+3. low level Language = binary Language (0's and 1's)
+
+
+compiler => whole prpogramme 
+interpreter =>  line by line  
+
+Features: 
+1. Easy to Learn 
+2. support multiple paradigms (functional ,procedural, oops)
+3. Simple Syntax  
+
+identifiers 
+-----------  
+
+1. alaphabets and numbers 
+2. cannot starts with number 
+3. whitespace character 
+4. reservered keywords are not allowed 
+5. can starts with _(underscore)
+
+Eg: 
+userName 
+user01
+1User  (wrong)
+_user
+user name (wrong)
+
+# variable 
+-----------
+=> Container 
+
+data types 
+
+int = integer
+float = decimal 
+str => Sequence of Character 
+boolean => True / False 
+complex => 
+
+list 
+tuple 
+set 
+dict 
+
+
+
+
+
+
+
+
+
+
+

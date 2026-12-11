@@ -545,3 +545,252 @@ m.items()
 
 for i in m.keys():
     print(i)
+
+
+# operators :
+operands + operator
+
+
+# types:
+1. Arithmetic operator (+,-,*,/,//,%,**)
+2. Bitwise operator
+3. comparision operator (>,<,>=,<=,!=,==)
+4. assignment operator (=,+=,-=,*=,/=,//=)
+5. logical operator (and , or ,not)
+6. membership operator (in ,not in)
+7. identity Operator (is , is not)
+
+
+1. Arithmetic operator (+,-,*,/,//,%,**) 
+a=50
+b=20 
+print(a+b)
+print("Sub",a-b)
+print("mul",a*b)
+print("div",5/2)
+print("floor",5//2)
+print("mod",5%2)
+print(2**3)
+
+#2. Assignment operator 
+a=10 
+print(a)
+a=a+5
+print(a)
+a+=5
+print(a)
+
+a=b=c=10
+print(b) 
+
+a,b,c=10,20,30
+print(c)
+
+a,b,c=[10,20,30]
+print(c)
+
+a=["apple","banana"]
+a,b=a
+print(b)
+print(a[0])
+print(a[1])
+
+for i in a:
+    print(i)
+
+# comparision operator
+
+a=10
+b=20 
+print(a>b)
+print(a<b)
+
+
+
+
+logical operator => to compare more than 1 comparision operator
+
+a=50
+b=10
+c=120 
+print(a>b and a>c)
+print(a>b or a>c)
+a=""
+print(not a)
+
+print(10 and 0)
+print(10 or 0)
+
+and 
+T T => T 
+F F => F 
+T F => F 
+F T => F 
+
+or 
+T T => T 
+T F => T 
+F T => T 
+F T => F 
+
+not 
+T => F 
+F => T
+
+
+# membership operator 
+
+a=[1,2,3,4,5]
+print(9 in a)
+print(3 in a)
+
+print(9 not in a)
+print(3 not in a)
+
+# identity operator 
+
+a=10 
+b=10 
+print(a is b)
+
+a=[10,20]
+b=[10,20]
+print(a is b)
+
+a=(10,20)
+b=(10,20)
+print(a is b)
+
+a=[10,20,30]
+b=a 
+print(a is b)
+
+a=[10,20,30]
+b=a.copy()
+print(a is b)
+
+
+# bitwise operator
+# o's, and 1's 
+
+- and => & 
+- or => | 
+- not => ~ 
+- xor => ^ 
+- >> right shift
+- << left shift
+
+
+print(bin(a))
+print(bin(b))
+
+1010
+0010
+----
+0010
+----
+1010
+-----
+
+a=1010 
+-----
+  0101
+-------
+
+
+
+
+
+a=10 
+b=2 
+print(a & b)
+print(a | b)
+print(2>>2)
+print(8>>2)
+
+print(2<<2)
+print(8<<2) 
+
+# conditional statement 
+if 
+if else 
+elif 
+match case 
+
+nested if
+tenary operator 
+
+
+age=18 
+
+if cond: 
+    stmt 
+
+
+
+print("Simple if ")
+age=19
+if age>=18 :
+    print("Eligible")
+print("End of the Program")
+
+
+if else 
+
+if cond : 
+    true stmt 
+else :
+    false stmt 
+
+
+age=12
+if age>=18:
+    print("Eligible")
+else:
+    print("not Eligible")
+
+a=150
+b=120 
+c=30 
+
+if a>b and a>c :
+    print(" A is Bigger")
+elif b>c:
+    print("B is Bigger")
+else :
+    print("C is Bigger")
+
+
+age=21
+has_voter_id =True
+
+if age>=18:
+    if has_voter_id:
+        print("Eligible to vote")
+    else:
+        print("need Voter id")
+else :
+    print("not eliglible")  
+
+day=11
+
+match day :
+    case 1 :
+        print("Monday")
+    case 2 :
+        print("Tue")
+    case _:
+        print("not match")
+
+day=70
+
+match day :
+    case 1 | 2 | 3 | 4 |5:
+        print("Weekday")
+    case 6|7 :
+        print("Weekend")
+    case _:
+        print("not match") 
+
+a=2
+print("Even" if a%2==0 else "ODD")
